@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Junto Privacy Policy
 
-**Effective date:** November 21, 2026
+**Effective date:** November 25, 2026
 **Contact:** parkerwiegman@gmail.com
 
 Junto helps you block adult content, gambling and anything else that pulls you off track, and limit social media on your iPhone. It's built so that what you do on your phone stays on your phone.
@@ -24,7 +24,8 @@ Junto uses Apple's Screen Time frameworks. When you choose apps, categories or w
 - Your settings: adult content level, Always Blocked, your Modes and schedules, the daily social limit, Strict Mode, locks and unblocks, and any 24-hour waits.
 - The apps, categories and websites you picked, as Apple's unreadable tokens.
 - Your answers during setup (age and daily phone time). They're used only to show your numbers on screen and are deleted when setup is finished. If you tell Junto you're under 13, that answer is kept so setup stays closed on this iPhone.
-- Your streak, and a short diagnostic log of Junto's own events (for example "daily limit reached"). The log never includes app names, websites or anything you view.
+- Your streak, how long Junto blocked each day (shown in the Activity tab, kept for two weeks), and a short diagnostic log of Junto's own events (for example "daily limit reached"). The log never includes app names, websites or anything you view.
+- When you tap "Something Better" on a block screen: which suggestion it showed and when, so Junto can open that suggestion the next time you open it. Junto uses it only within 10 minutes and deletes it the next time Junto opens. It never includes what was blocked.
 
 None of this is sent to us or anyone else.
 
@@ -40,7 +41,7 @@ In places where the law requires it (for example Texas, Utah and Louisiana), Jun
 
 **Subscriptions (Apple and RevenueCat).** Payments are handled entirely by Apple; we never see your payment details. To check whether your subscription is active, Junto uses RevenueCat, which receives your App Store purchase information (what you bought, when, and your App Store country) and a random ID that Junto creates. That ID isn't linked to your name, Apple Account or email address. This is needed for the app to work, so it isn't affected by the switch.
 
-**Notifications.** The reminder before your free trial ends and the "Show me something better" notifications are created on your iPhone and aren't sent through any server. Junto doesn't send marketing notifications.
+**Notifications.** The reminder before your free trial ends and the "Something Better" notifications are created on your iPhone and aren't sent through any server. Junto doesn't send marketing notifications.
 
 ## Your choices
 
@@ -80,4 +81,3 @@ If this policy changes, we'll update the date above and describe what changed in
 ## Contact
 
 Questions: parkerwiegman@gmail.com
-
