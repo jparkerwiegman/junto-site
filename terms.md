@@ -4,15 +4,16 @@ title: Terms of Use
 
 # Junto Terms of Use
 
-**Effective date:** November 21, 2026
+
+**Effective date:** December 12, 2026
 **Contact:** parkerwiegman@gmail.com
 
-These terms are an agreement between you and Parker Wiegman, the developer of Junto ("we", "us"). By downloading or using Junto, you agree to them. If you don't agree, please don't use Junto. Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; where the two differ, these terms apply to the extent the law allows.
+These terms are an agreement between you and John Wiegman, the developer of Junto ("we", "us"). By downloading or using Junto, you agree to them. If you don't agree, please don't use Junto. Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; where the two differ, these terms apply to the extent the law allows.
 
 ## 1. Who can use Junto
 
 - You must be **13 or older**.
-- If you're **under 18** (or under the age of majority where you live), you may use Junto only with the permission of a parent or legal guardian, who agrees to these terms on your behalf. In some places (for example Texas, Utah and Louisiana), Apple also asks a parent to approve the download and any purchase.
+- If you're **under 18** (or under the age of majority where you live), you may use Junto only with the permission of a parent or legal guardian, who agrees to these terms on your behalf. Where the law requires it, Apple also asks a parent to approve the download and any purchase.
 - Junto is a self-control tool for your own iPhone. Don't use it to monitor or restrict someone else's device.
 
 ## 2. What Junto is, and what it isn't
@@ -53,7 +54,7 @@ We may update these terms. We'll change the date above and mention important cha
 
 ## 9. Governing law
 
-These terms are governed by the laws of the United States and the state where the developer lives, without regard to conflict-of-law rules. If you live in the EU, the UK or another place whose consumer laws give you more protection, those protections still apply.
+These terms are governed by the laws of the United States and the Commonwealth of Massachusetts, without regard to conflict-of-law rules. If you live in the EU, the UK or another place whose consumer laws give you more protection, those protections still apply.
 
 ## 10. Contact
 

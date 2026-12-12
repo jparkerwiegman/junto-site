@@ -4,6 +4,7 @@ title: Junto Support
 
 # Junto Support
 
+
 Questions, problems or feedback: **parkerwiegman@gmail.com**. Please include your iPhone model and iOS version.
 
 - [Privacy Policy](privacy.html)
@@ -39,6 +40,9 @@ Junto's Screen Time access was turned off in iOS Settings. Open Junto and follow
 
 **An app I want blocked isn't blocked.**
 iOS doesn't tell Junto which apps are installed, so apps have to be chosen in Junto. X is usually listed under News, not Social Networking. Some Apple apps (like Phone, Messages and Settings) can't be blocked by any app.
+
+**I blocked a website, but its app still opens (or shows Apple's "Restricted" screen).**
+Blocking a website blocks it in Safari and in other apps' web pages, not the app that belongs to it. To block the app, pick the app too (e.g. tiktok.com and the TikTok app). An app that shows pages from a blocked website inside itself may show Apple's "Restricted" screen there instead of Junto's; iOS draws that screen, and apps can't change it. Apps installed after you made a Mode are blocked only if you add them, or if the Mode blocks their whole category.
 
 **Can Junto see what I do on my phone?**
 No. Junto uses Apple's Screen Time, which gives it unreadable tokens instead of app names or browsing history. See the [Privacy Policy](privacy.html).

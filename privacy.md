@@ -4,7 +4,9 @@ title: Privacy Policy
 
 # Junto Privacy Policy
 
-**Effective date:** November 25, 2026
+
+**Effective date:** December 12, 2026
+**Developer:** John Wiegman
 **Contact:** parkerwiegman@gmail.com
 
 Junto helps you block adult content, gambling and anything else that pulls you off track, and limit social media on your iPhone. It's built so that what you do on your phone stays on your phone.
@@ -31,7 +33,7 @@ None of this is sent to us or anyone else.
 
 ## Your age range from Apple
 
-In places where the law requires it (for example Texas, Utah and Louisiana), Junto may ask Apple for your age range during setup, using Apple's Declared Age Range feature on iOS 26.2 and later. Apple asks you before sharing it, and Junto only learns a range (like "13 to 17" or "18 and over"), never your birthday. Junto uses it only to confirm you're 13 or older. It isn't stored or sent anywhere.
+In places where the law requires it, Junto may ask Apple for your age range during setup, using Apple's Declared Age Range feature on iOS 26.2 and later. Apple asks you before sharing it, and Junto only learns a range (like "13 to 17" or "18 and over"), never your birthday. Junto uses it only to confirm you're 13 or older. It isn't stored or sent anywhere.
 
 ## What leaves your iPhone, and why
 
